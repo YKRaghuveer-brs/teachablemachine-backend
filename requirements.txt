@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+python-multipart
+minio
+nest-asyncio
+tensorflow
+keras
+opencv-python-headless
+Pillow
+albumentations
+rembg
+scikit-learn
+numpy
+python-dotenv
+onnxruntime
+streamlit
+requests
