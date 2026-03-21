@@ -2,7 +2,6 @@ fastapi
 uvicorn
 python-multipart
 minio
-nest-asyncio
 tensorflow
 keras
 opencv-python-headless
@@ -13,5 +12,11 @@ scikit-learn
 numpy
 python-dotenv
 onnxruntime
-streamlit
-requests
+pydub
+librosa
+xgboost
+pandas
+httpx
+kaggle
+pycryptodome
+openpyxl
